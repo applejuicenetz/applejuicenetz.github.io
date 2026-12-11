@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "jekyll-serve",
+      "type": "shell",
+      "command": "docker run --rm --name jekyll-serve -e JEKYLL_ENV=development -p 4000:4000 -p 35728:35728 -v \"${workspaceFolder}/docs:/srv/jekyll/\" -v \"${workspaceFolder}/gem:/usr/local/bundle/\" jekyll/jekyll:4 bundle exec jekyll serve --host 0.0.0.0 --livereload --livereload-port 35728 --force_polling",
+      "problemMatcher": []
+    }
+  ]
+}
